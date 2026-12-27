@@ -13,12 +13,21 @@ Here's what I've been up to lately.
 
 ???+ timeline "2026/08/28: Ended koolio.ai Internship"
 
-    I ended my internship at koolio.ai, where I worked as a full-stack engineer across koolio's React/TypeScript web and mobile clients, Python microservice backend, and admin panel. I built admin panel authentication, subscription management, and analytics dashboards; shipped mobile Firebase push notifications, deep linking, and native Google/Apple sign-in with backend provisioning; built Gemini-based content-safety filtering to enforce ElevenLabs/Lyria compliance; and stood up the team's first mobile end-to-end testing suite with Maestro and Appium, along with recurring koolAgent voice-generation fixes.
+    I ended my internship at koolio.ai, where I worked full-stack across a React/TypeScript web app, Expo mobile app, and Python microservice backend on Google Cloud. I independently built an admin panel with three-tier access, Stripe subscriptions, and usage dashboards that informed pricing. I also owned mobile Firebase push notifications, deep linking, and native Google/Apple sign-in with backend user provisioning, and developed Gemini-based content-safety filtering of prompts and scripts to enforce ElevenLabs and Lyria compliance. After evaluating Maestro and Appium, I built the team's first mobile end-to-end testing suite in Maestro with a few dozen flows. Finally, I fixed defects in koolAgent, an AI audio agent, including mistimed script segments and compression that made exports too loud.
+
+
+???+ timeline "2026/08: Personal Website Updates"
+
+    I automated deployments of my personal website with GitHub Actions and OIDC, so that changes are built and published to AWS on every push. I also added a few minor quality of life features.
+
+    **Links:**  
+    - <a href="https://nikhilv.net" style="color: #a29177ff;">The website you're on right now</a>   
+    - <a href="https://github.com/heatstroke1234/resume-static-site.git" style="color: #a29177ff;">Site MKDocs code (GitHub)</a>
 
 
 ???+ timeline "2026/08: Developed Personal Finance Management App"
 
-    I finished developing a full-stack finance tracker that organizes transactions into billing periods, with per-card utilization tracking and automatic balance rollover. I built it with Next.js, React, and TypeScript on a Supabase Postgres backend, plus a Claude API assistant using tool calling and web search, and containerized it with Docker and deployed it to AWS Amplify via Terraform.
+    I finished developing a full-stack finance tracker with billing periods, per-card utilization, and automatic balance rollover, which I had been working on since March. I built it with Next.js, React, TypeScript, and Supabase, and added a Claude API assistant with tool calling and web search. I also used Terraform to migrate hosting from Docker on AWS ECS to AWS Amplify, cutting costs from about $30 to about $1 per month.
 
     **Links:**  
     - <a href="https://github.com/heatstroke1234/spreadsheet-website" style="color: #a29177ff;">Project code (GitHub)</a>
@@ -36,25 +45,22 @@ Here's what I've been up to lately.
 
 ???+ timeline "2025/12/12: Ended Undergraduate Data Science Researcher Job"
 
-    I ended my work as an undergraduate data science researcher at the The Data Mine in Purdue University, on behalf of the 3M Company. During my time there, I developed a consumables inventory management prototype for 3M’s accelerated weathering lab in an Agile environment. I did this by helping build the relational SQL database and connecting it to a React dashboard via a Flask API, which enabled real-time KPI tracking and low-stock/maintenance alerts, improving visibility and reducing inventory disruptions.
+    I ended my work as an undergraduate data science researcher at The Data Mine in Purdue University, on behalf of the 3M Company. During my time there, I built the React dashboard for an inventory prototype on a 12-person Agile team with 3M’s accelerated weathering lab. The dashboard surfaced low-stock and maintenance alerts from cataloged inventory, backed by a SQL database and Flask API. I presented the dashboard to 3M leadership and handed over the prototype, improving inventory visibility for the lab.
 
 
 ???+ timeline "2025/08/29: Ended Stealth Startup Internship"
 
-    I ended my time working as an intern at a stealth startup. During my time, I designed and developed a meal planner program and recipe book that creates a customized meal plan viewable in calendar format based on user preferences. To accomplish this, I utilized Next.js for frontend, TypeScript-based Supabase Edge Functions (with Supabase database and Google OAuth authentication) for backend, and GPT-4.1-mini for meal plan generation, all deployed via AWS Amplify.
-
-    **Links:**  
-    - <a href="https://forksify.com" style="color: #a29177ff;">Link to web app (Forksify)</a>
+    I ended my time working as an intern at a stealth startup. During my time, I built an AI meal planner and recipe book MVP as main developer under the CEO, with a drag-and-drop weekly calendar. I developed the Next.js frontend and Supabase backend (Edge Functions, Postgres, and Google/email sign-in) on AWS Amplify. I also resolved 504 timeouts on 21-meal plans by moving generation from AWS Lambda to Edge Functions, bypassing a 30-second hosting limit, and generating only the meals needed. In addition, I cut LLM token prices by 84% by moving from GPT-4o to GPT-4.1-mini, and added output validation and retries for bad responses.
 
 
 ???+ timeline "2025/08/25: Started Undergraduate Data Science Researcher Job"
 
-    I started working as an undergraduate data science researcher at the The Data Mine in Purdue University, on behalf of the 3M Company.
+    I started working as an undergraduate data science researcher at The Data Mine in Purdue University, on behalf of the 3M Company.
 
 
 ???+ timeline "2025/07: Personal Website Overhaul"
 
-    I completed a massive overhaul of my personal website, adding more organization of pages and quality of life features.
+    I completed a massive overhaul of my personal website, adding more organization of pages and quality of life features. I also improved its AWS setup with a private S3 bucket, CloudFront with Origin Access Control, and a CloudFront Function to serve multipage URLs.
 
 
     **Links:**  
@@ -70,14 +76,14 @@ Here's what I've been up to lately.
     - <a href="https://www.credly.com/badges/ff58be62-902d-430b-80f3-d23ec3c6acba/public_url" style="color: #a29177ff;">Credly certification</a><br> 
 
 
-???+ timeline "2024/05/01: Ended Undergraduate Data Science Researcher Job"
+???+ timeline "2025/05/01: Ended Undergraduate Data Science Researcher Job"
 
-    I ended my work as an undergraduate data science researcher at the The Data Mine in Purdue University, on behalf of the Knudsen Institute.
+    I ended my work as an undergraduate data science researcher at The Data Mine in Purdue University, on behalf of the Knudsen Institute.
 
 
 ???+ timeline "2025/05: Completed Honors Research Project"
 
-    I worked over the Spring 2025 semester in order to make an AI-driven model that could predict future U.S. elections to a reasonable degree of accuracy, advised by Professor Yexiang Xue. I also presented my results to an audience of like-minded peers.
+    I worked over the Spring 2025 semester to build a ridge regression model that predicts the U.S. popular-vote margin from 18 features, advised by Professor Yexiang Xue. I used walk-forward validation to expose overfitting: the model was near-perfect on past data, but had a 2.76-point error on unseen elections. I also presented my results to an audience of like-minded peers.
 
     **Links:**  
     - <a href="https://github.com/heatstroke1234/honors-project.git" style="color: #a29177ff;">Project work and report (GitHub)</a>   
@@ -86,7 +92,7 @@ Here's what I've been up to lately.
 
 ???+ timeline "2025/04/30: 2025 Data Mine Corporate Partners Symposium"
 
-    Over the course of the 2024-2025 academic year, I worked with a team within the Knudsen Institute to design and implement web scraping solutions with BeautifulSoup and Selenium, and train an NER model to recognize and effectively categorize manufacturing terminology. We presented our work at this symposium.
+    Over the course of the 2024-2025 academic year, I supported a 16-person team working with the Knudsen Institute that scraped 20+ sites and fine-tuned an NER model to recognize and categorize manufacturing terminology, reaching an F1 score of 0.82. I designed the poster for our work, which we presented at this symposium.
 
     **Links:**  
     - <a href="https://datamine.purdue.edu/knudsen-institute/" style="color: #a29177ff;">Symposium poster and video</a> 
@@ -107,7 +113,7 @@ Here's what I've been up to lately.
 
 ???+ timeline "2024/08/19: Started Undergraduate Data Science Researcher Job"
 
-    I started working as an undergraduate data science researcher at the The Data Mine in Purdue University, on behalf of the Knudsen Institute.
+    I started working as an undergraduate data science researcher at The Data Mine in Purdue University, on behalf of the Knudsen Institute.
 
 
 ???+ timeline "2024/08: Built Personal Website"
@@ -140,12 +146,12 @@ Here's what I've been up to lately.
 
 ???+ timeline "2024/04/26: Ended Undergraduate Data Science Researcher Job"
 
-    I ended my work as an undergraduate data science researcher at the The Data Mine in Purdue University, on behalf of CAS (Pistoia Alliance).
+    I ended my work as an undergraduate data science researcher at The Data Mine in Purdue University, on behalf of CAS (Pistoia Alliance).
  
 
 ???+ timeline "2024/04/24: 2024 Data Mine Corporate Partners Symposium"
 
-    Over the course of the 2024 Spring semester, I worked with a team within CAS (Pistoia Alliance) to produce detailed data visualizations, including directed graphs, bar charts, and pie charts. We utilized Agile development as well as Python and R programming as part of a team to conduct complex data analysis for CAS Chemicals, and presented our work at this symposium.
+    Over the course of the 2024 Spring semester, I worked with a team within CAS (Pistoia Alliance), where I created bar, pie, and network charts in Python relating chemical groups to hazard alerts. I also designed the poster for our work, which we presented at this symposium.
 
     **Links:**  
     - <a href="https://datamine.purdue.edu/cas/" style="color: #a29177ff;">Symposium poster and video</a>
@@ -153,12 +159,12 @@ Here's what I've been up to lately.
 
 ???+ timeline "2024/01/08: Started Undergraduate Data Science Researcher Job"
 
-    I started working as an undergraduate data science researcher at the The Data Mine in Purdue University, on behalf of CAS (Pistoia Alliance). 
+    I started working as an undergraduate data science researcher at The Data Mine in Purdue University, on behalf of CAS (Pistoia Alliance). 
 
 
 ???+ timeline "2023/08: Received HarvardX Professional Data Science Certificate"
 
-    I completed coursework taught by a Harvard professor and completed two data science projects in order to receive this certificate.
+    I completed coursework taught by a Harvard professor and completed two data science projects in R in order to receive this certificate. In the MovieLens project, I predicted film ratings from 10M MovieLens ratings, cutting error (RMSE) from 1.06 to 0.78 with matrix factorization.
 
     **Links:**  
     - <a href="https://credentials.edx.org/credentials/e258ae885e3142f3b80f5c18720e22d5/" style="color: #a29177ff;">Certification</a>  
